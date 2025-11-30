@@ -1,0 +1,76 @@
+.charitable-initiatives {
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  padding: 80px 0;
+  color: white;
+  text-align: center;
+}
+
+.section-title-white {
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.section-subtitle-white {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.section-description-white {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 800px;
+  margin: 0 auto 48px;
+  line-height: 1.6;
+}
+
+.organizations-grid {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.organization-card {
+  text-align: center;
+}
+
+.org-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.org-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  max-width: 150px;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .section-title-white {
+    font-size: 28px;
+  }
+
+  .section-subtitle-white {
+    font-size: 22px;
+  }
+
+  .organizations-grid {
+    gap: 32px;
+  }
+}

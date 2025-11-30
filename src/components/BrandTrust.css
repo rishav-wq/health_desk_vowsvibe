@@ -1,0 +1,43 @@
+.brand-trust {
+  background: white;
+  padding: 80px 0;
+}
+
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 48px;
+}
+
+.trust-badge {
+  text-align: center;
+}
+
+.trust-icon {
+  font-size: 60px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #dbeafe, #93c5fd);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.trust-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  white-space: pre-line;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .trust-badges {
+    gap: 40px;
+  }
+}
